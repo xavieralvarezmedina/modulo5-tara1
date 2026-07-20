@@ -1,0 +1,7 @@
+Como ciudadano afectado por una problemática local, quiero registrar una petición formal a través de un formulario web para dejar una evidencia clara y estructurada del caso ante la veeduría.
+
+Como veedor comunitario, quiero visualizar todos los reportes y peticiones ciudadanas en un tablero de seguimiento para clasificar, asignar y gestionar el estado de cada caso de forma eficiente.
+
+Como coordinador del equipo de veeduría, quiero recibir una notificación automática en el canal de Telegram cuando una petición esté cerca de vencer su plazo legal, para asegurar que las autoridades respondan a tiempo.
+
+Como ciudadano interesado en la transparencia, quiero consultar el histórico de reportes comunitarios ya resueltos para verificar las acciones tomadas y evitar duplicar solicitudes sobre un mismo problema.

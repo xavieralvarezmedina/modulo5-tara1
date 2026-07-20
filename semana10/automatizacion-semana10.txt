@@ -1,0 +1,7 @@
+Evento: Un ciudadano envía un nuevo reporte desde el formulario web de la veeduría.
+
+Mensaje en Telegram:
+"¡Alerta! Se ha registrado un nuevo reporte en el sistema de veeduría. Código del caso: #1024. Por favor revisa el tablero de control."
+
+Información que no debe enviarse por seguridad:
+No se deben mandar los nombres de las personas, números de cédula, teléfonos, direcciones de las casas, ni fotos donde se vea quién denuncia. Esto se hace para cuidar la privacidad y la seguridad de la gente en la comunidad.

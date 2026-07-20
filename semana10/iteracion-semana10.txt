@@ -1,0 +1,16 @@
+¿Qué 2 tareas del backlog harías primero?
+La Historia 1: El desarrollo e implementación del formulario web para el registro de la petición ciudadana.
+La Historia 2: La creación del tablero de gestión y seguimiento para los veedores comunitarios. 
+
+¿Por qué son las más importantes?
+El Formulario de Petición (H1) es la puerta de entrada de la participación ciudadana. Si la comunidad no tiene cómo registrar de manera clara y formal sus alertas o solicitudes sobre las problemáticas locales, el software no cumple su función de veeduría. 
+El Tablero de Seguimiento (H2) permite la organización colectiva. En los procesos de control social, la información no puede quedarse en un limbo o en un correo estancado; los líderes y veedores necesitan una interfaz para centralizar, clasificar y dar trámite a esos datos con transparencia.
+
+¿Qué significa para ti que una tarea esté “terminada”?
+que una tarea esté "terminada" significa que la funcionalidad no solo está escrita en tu código local, sino que es segura, transparente y está lista para ser usada por la comunidad en el territorio.
+
+Prueba de flujo comunitario exitosa: Se realizaron pruebas simulando el entorno de un ciudadano real (enviando datos de prueba) y se validó que la información llegue íntegra al tablero.
+
+Control de versiones en Git: El código limpio y libre de datos sensibles quedó respaldado con su respectivo commit descriptivo en el repositorio Git del equipo.
+
+Integración confirmada (si aplica): Los nodos de automatización diseñados en n8n están activos y conectados correctamente con los canales de notificación (como Telegram).
